@@ -1,0 +1,5 @@
+tf-nightly
+numpy
+streamlit
+h5py
+protobuf
